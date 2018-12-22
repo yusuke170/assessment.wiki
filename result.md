@@ -1,13 +1,13 @@
 # 診断結果
--{userName}はネズミです
--{userName}は牛です
--{userName}はトラです
--{userName}はうさぎです
--{userName}は龍です
--{userName}は蛇です
--{userName}は馬です
--{userName}は羊です
--{userName}は猿です
--{userName}は鳥です
--{userName}は犬です
--{userName}は猪です
+- {userName}はネズミです
+- {userName}は牛です
+- {userName}はトラです
+- {userName}はうさぎです
+- {userName}は龍です
+- {userName}は蛇です
+- {userName}は馬です
+- {userName}は羊です
+- {userName}は猿です
+- {userName}は鳥です
+- {userName}は犬です
+- {userName}は猪です
